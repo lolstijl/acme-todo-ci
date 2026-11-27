@@ -1,0 +1,21 @@
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  logger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hostname
+        run: hostname
+
+      - name: username
+        run: whoami
+
+      - name: OS
+        run: uname -a
+
+      - name: inhoud van de werkmap
+        run: ls -la
+  
